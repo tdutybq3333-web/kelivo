@@ -109,6 +109,7 @@ object ProotCommand {
         }
 
         val processEnv = linkedMapOf(
+            "PROOT_NO_SECCOMP" to "1",
             "PROOT_LOADER" to File(nativeLibDir, LOADER_LIB).absolutePath,
             "PROOT_TMP_DIR" to tmpDir.absolutePath,
             "TMPDIR" to tmpDir.absolutePath,

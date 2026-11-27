@@ -74,10 +74,11 @@ jobs:
           java-version: '17'
           cache: 'gradle'
 
-      - name: 🐦 安装 Flutter (Master)
+      - name: 🐦 安装 Flutter (Stable 3.47.9)
         uses: subosito/flutter-action@v2
         with:
-          channel: master
+          flutter-version: '3.47.9'
+          channel: stable
           cache: true
 
       - name: 📝 Inject fallback

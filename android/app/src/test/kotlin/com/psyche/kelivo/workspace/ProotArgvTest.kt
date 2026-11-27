@@ -95,7 +95,7 @@ class ProotArgvTest {
             assertEquals("/libs/libproot_exec.so", launch.argv.first())
             assertTrue(launch.argv.contains("/storage/My Notes:/mounts/Notes"))
             assertFalse(launch.argv.any { it.startsWith("--read-only") })
-            assertFalse(launch.processEnv.containsKey("PROOT_NO_SECCOMP"))
+            assertEquals("1", launch.processEnv["PROOT_NO_SECCOMP"])
         }
     }
 
